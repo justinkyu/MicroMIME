@@ -49,3 +49,10 @@ Lightweight utility for inspecting MIME types and content information.
 
 MIT License
 
+
+---
+
+## Screenshot
+
+![Demo](screenshots/demo.jpg)
+
